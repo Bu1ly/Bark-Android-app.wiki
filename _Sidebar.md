@@ -8,9 +8,6 @@
 * Manuals:
     * [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
     * [Devloper Manual](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Developer-Guide)
-    * [Version Control - Client](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Version-Control---Client)   
-    * [Version Control - Server](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Version-Control---Server)  
-    * [Version Control - API](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Version-Control---API)
 
     
 
