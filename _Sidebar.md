@@ -1,13 +1,11 @@
 **Table of contents**
 * [Home](https://github.com/Bu1ly/Bark-Android-app/wiki)
-* [Our Team](https://github.com/Bu1ly/classProject/wiki/Our-Team)
-* Materials:
-    * [Inception](https://github.com/Bu1ly/classProject/wiki/Inception)
-    * [SRS - Software Requirments Specification](https://github.com/Bu1ly/classProject/wiki/SRS---Software-Requirements-              Specification)
-    * [Software Design Specification](https://github.com/Bu1ly/classProject/wiki/Software-Design-Specification)
-* Manuals:
-    * [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
-    * [Devloper Manual](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Developer-Guide)
+* [Our Team](https://github.com/Bu1ly/Bark-Android-app/wiki/Team)
+* [Schedule And Meetings:](https://github.com/Bu1ly/Bark-Android-app/wiki/Schedule-and-Meetings)
+    * []()
+    * []()
+    * []()
+
 
     
 
