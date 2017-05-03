@@ -4,7 +4,7 @@
 * [Schedule And Meetings:](https://github.com/Bu1ly/Bark-Android-app/wiki/Schedule-and-Meetings)
     * [Getting Started](https://github.com/Bu1ly/Bark-Android-app/wiki/Getting-Started)
     * [Raw Work](https://github.com/Bu1ly/Bark-Android-app/wiki/Raw-work)
-    * [Prototype](https://github.com/Bu1ly/Bark-Android-app/wiki/Raw-work)
+    * [Prototype](https://github.com/Bu1ly/Bark-Android-app/wiki/Prototype)
 
 
     
