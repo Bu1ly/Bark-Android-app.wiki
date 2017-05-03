@@ -8,17 +8,20 @@ Time: 7/2/17 .
 
 ## Topics:
 
-1. CLIENT side choosing the right way to update the coords to the server (by time/ by distance), we think the better way to do so is by distance change.
+1. What we achieved.
 
-2. SERVER side - design the search by distance function for start, and start implementing it.
+2. Expectations.
 
-3. we gonna progress at home aswell and update work in trello and email
+2. What should be in Prototype.
+
+
 
 ## Discussion:
-### Designed the data structure to pass through.
-### Designing the Maps algorythm.
-### What should be in Prototype.
+### Showed progress and features that are ready.
+### Yael pointed on things that need more attention.
+### Missing .
+### Future work.
 
 # Ar's:
  ### Assaf - UI work + implementation of features on client side.
- ### Danny - Maps implementation and design, implementation of more features + server functionality for Client side.
+ ### Danny - implementation of features + server functionality for Client side.
